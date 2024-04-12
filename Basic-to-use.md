@@ -20,17 +20,10 @@ qastronaut/
 │   └── api_key.json
 │
 ├── functions/
-│   ├── create_postman.py
-│   ├── fetch_data_postman.py
-│   └── welcome.py
-│
+|
 ├── images/
-│   └── logo_qastronaut.png
 │
 ├── unit_tests/
-│   ├── test_create_postman.py
-│   ├── test_fetch_data_postman.py
-│   └── test_welcome.py
 │
 ├── qastronaut.py
 ├── README.md
