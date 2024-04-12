@@ -20,7 +20,7 @@ qastronaut/
 │   └── api_key.json
 │
 ├── functions/
-|
+│
 ├── images/
 │
 ├── unit_tests/
