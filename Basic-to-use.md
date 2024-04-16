@@ -5,19 +5,25 @@ After installation you will have a folder structure similar to this:
 ```bash
 qastronaut/
 │
-├── config/
-│   ├── requests/
-│   │   └── curl.txt
-│   ├── requests_names/
-│   │   └── user_requests.txt
-│   ├── tests/
-│   │   └── body/
-│   │       ├── empty.txt
-│   │       ├── invalid.txt
-│   │       ├── nonexistent.txt
-│   │       ├── null.txt
-│   │       └── size.txt
-│   └── api_key.json
+├── config
+│   ├── api_key.json
+│   ├── requests
+│   │   └── curl.txt
+│   ├── requests_names
+│   │   └── user_requests.txt
+│   └── tests
+│       ├── body
+│       │   ├── empty
+│       │   ├── invalid
+│       │   ├── nonexistent
+│       │   ├── null
+│       │   └── size
+│       └── params
+│           ├── empty
+│           ├── invalid
+│           ├── nonexistent
+│           ├── null
+│           └── size
 │
 ├── functions/
 │
