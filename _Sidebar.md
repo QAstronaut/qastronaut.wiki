@@ -1,2 +1,2 @@
 * [Introduction](Introduction)
-* [First Steps](First_Steps)
+* [First-Steps](First-Steps)
