@@ -1,6 +1,6 @@
 # Get started in QAstronaut
 
-Welcome to the QAstronaut Wiki! This is the place to find official information on how to use QAstronaut in your API tests.
+This section of the Wiki contains topics about how to get started using QAstronaut.
 
 ## First Steps
 
