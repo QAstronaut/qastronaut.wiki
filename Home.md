@@ -6,6 +6,10 @@ Welcome to the QAstronaut Wiki! This is the place to find official information o
 
 To get your first steps on QAstronaut, go to the [Introduction](Introduction) section.
 
+## Simplifying
+
+You still don't quite understand what QAstronaut is for, go to the [Simplifying](Simplifying) part of this Wiki.
+
 ## Test APIs quickly
 
 At QAstronaut you can optimize your time!
