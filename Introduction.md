@@ -151,3 +151,5 @@ price has been tested empty
 ```
 
 8. Once that is done, QAstronaut will show the corresponding HTTP request and start creating tests in the Postman workspace, providing feedback for each created HTTP request.
+
+Now you've performed your first API test using QAstronaut, if you have any questions, don't hesitate to visit the [Troubleshooting](Troubleshooting) section on this Wiki.
