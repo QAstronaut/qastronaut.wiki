@@ -4,7 +4,7 @@ This section of the Wiki contains topics about how to get started using QAstrona
 
 ## First Steps
 
-To get your first steps on QAstronaut, go to the [first steps](First_Steps) section.
+To get your first steps on QAstronaut, go to the [First Steps](First_Steps) section.
 
 ## Test APIs quickly
 
