@@ -71,7 +71,7 @@ Alternatively, you have the option to create your test script for the scenarios 
 In QAstronaut, the names of [Requests](https://learning.postman.com/docs/sending-requests/requests/) are defined as follows:
 
 ```text
-CT000 - user_requests - JSON Field - Scenario
+CT000 - JSON Field - Scenario - user_requests
 ```
 
 1. "CT000" represents a unique counter for each test scenario.
