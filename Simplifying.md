@@ -1,5 +1,3 @@
-## Simplifying
-
 QAstronaut is a tool designed to make API testing easier by automatically generating test scenarios in Postman. Here's a simple breakdown of what it does and how to use it:
 
 ### What QAstronaut Does
