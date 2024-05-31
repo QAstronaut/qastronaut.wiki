@@ -11,7 +11,7 @@ QAstronaut helps you test your API endpoints by:
 
 The following diagram illustrates this process:
 
-![Uploading QAstronaut_simple.jpg…]()
+![QAstronaut_simple.jpg…](https://github.com/QAstronaut/qastronaut/blob/main/images/QAstronaut_simple.jpg)
 
 ### How to Use QAstronaut
 
